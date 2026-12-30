@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fa-text-tools"
+version = "0.1.0"
+description = "Small, dependency-free Python utilities for Persian text: normalization, digits, slugs, Iranian mobile numbers, number formatting, and Jalali calendar conversion."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Reza" },
+]
+keywords = ["persian", "farsi", "jalali", "text-processing", "slugify", "iran"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Persian",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Arashsam2009/fa-text-tools"
+Repository = "https://github.com/Arashsam2009/fa-text-tools"
+
+[tool.setuptools.packages.find]
+where = ["src"]
